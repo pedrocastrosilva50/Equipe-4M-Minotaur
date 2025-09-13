@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arma - MinoLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/arma.css">
+    <link rel="icon" href="images/favicon2.png" type="image/x-icon">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid"> <button class="navbar-toggler bg-light" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item bg-light"> <a class="nav-link" href="index.html">Menu</a> </li>
+                        <li class="nav-item bg-light"> <a class="nav-link" href="quemsomos.html">Quem Somos</a> </li>
+                        <li class="nav-item bg-light"> <a class="nav-link" href="robo.html">Robô</a> </li>
+                        <li class="nav-item bg-warning"> <a class="nav-link active" aria-current="page"
+                                href="arma.html">Arma</a> </li>
+                        <li class="nav-item bg-light"> <a class="nav-link" href="galeria.html">Galeria</a> </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <header>
+
+            <main class="flex-grow-1">
+                <section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <div class="col-12 col-lg-6 order-lg-1 order-2">
+                <h2 class="mb-3">Arma do Minotaur</h2>
+                <p>
+                     No protótipo inicial, a arma do Minotaur nasceu da simplicidade criativa: dois palitos de churrasco com bolas de isopor nas pontas, recheadas de agulhas afiadas. Esse mecanismo,
+                     apesar de rudimentar, foi pensado para um único objetivo estratégico — 
+                     estourar as bexigas dos adversários. A solução traduz o espírito da MinoLab: transformar ideias acessíveis em sistemas funcionais, 
+                     que unem aprendizado prático e impacto direto na arena.
+                </p>
+            </div>
+            
+            <div class="col-12 col-lg-6 order-lg-2 order-1">
+                <img src="images/armacr7.png" class="img-fluid rounded shadow-sm"
+                    alt="Arma do NextBot">
+            </div>
+        </div>
+    </div>
+</section>
+
+                <section class="py-5" style="background-color: rgb(0,0,112);">
+                    <div class="container">
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h5">Mecânica</h3>
+                                    <p>A estrutura da arma foi projetada para ser leve, resistente e fácil de ajustar.</p>
+                                    <ul class="mb-0">
+                                        <li>Suporte firme fixado ao chassi</li>
+                                        <li>Materiais simples, mas eficazes para prototipagem</li>
+                                        <li>Facilidade de substituição ou manutenção rápida entre batalhas</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h5">Atuação</h3>
+                                    <p>O sistema de ataque é baseado no giro rápido dos palitos com as esferas de isopor com agulhas, garantindo eficiência em batalhas com bexigas.</p>
+                                    <ul class="mb-0">
+                                        <li>Servomotor com torque suficiente para girar o mecanismo</li>
+                                        <li>Curso controlado para evitar quebras ou desalinhamentos</li>
+                                        <li>Proteções físicas básicas para manter consistência no disparo</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h5">Controle</h3>
+                                    <p>A lógica de disparo foi integrada ao microcontrolador, coordenando o movimento da arma com precisão e segurança.</p>
+                                    <ul class="mb-0">
+                                        <li>Interface dedicada no Arduino para acionamento rápido</li>
+                                        <li>Tratamento de ruído (debounce) nos sinais de controle</li>
+                                        <li>Modos de operação configuráveis para diferentes estratégias</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-5 bg-light">
+                    <div class="container">
+                        <h2 class="mb-4">Funcionamento</h2>
+                        <div class="row g-4">
+                            <div class="col-12 col-md-6">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h6"> Ciclo de Ação</h3>
+                                    <p class="mb-0">
+                                         O ataque inicia quando o comando é enviado pela chave de fim de curso: o servomotor aciona os 
+                                         palitos com esferas de isopor cheias de agulhas, que giram em alta velocidade em direção ao adversário. Após o impacto, o sistema retorna para 
+                                         a posição inicial, pronto para um novo disparo.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h6">Integração com o Robô </h3>
+                                    <p class="mb-0">
+                                        A arma conversa diretamente com o sistema central do Minotaur. O Arduino coordena os sinais de ataque e movimentação, garantindo sincronia entre 
+                                        locomoção e ofensiva.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-5 bg-light">
+                    <div class="container">
+                        <h2 class="mb-4">Segurança</h2>
+                        <div class="row g-4">
+                            <div class="col-12 col-md-6">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h6">Boas Práticas</h3>
+                                    <p class="mb-0">
+                                         Antes de cada partida, é essencial verificar o encaixe dos palitos, firmeza do servo e fixação das agulhas.
+                                         O uso deve ser feito em ambiente controlado, sempre respeitando os limites da arena.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="h-100 p-4 bg-white rounded shadow-sm">
+                                    <h3 class="h6">Mecanismos de Proteção</h3>
+                                    <p class="mb-0">
+                                         Para evitar acidentes, foram implementados limites físicos no curso do servo e travas 
+                                         que impedem o disparo fora da arena. Em caso de falha, o controlador pode cortar a energia da arma instantaneamente.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+               <h2 class="mt-5 mb-4 text-center">Manutenção & Atualizações</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-8 mx-auto">
+        <div class="h-100 p-4 bg-white rounded shadow-sm text-center">
+          <p class="mb-0">
+             A confiabilidade da arma depende de revisões constantes. Após cada combate, os palitos 
+             e agulhas devem ser inspecionados e substituídos se necessário. O firmware pode ser atualizado para ajustar ângulos de giro e modos de operação.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+            </main>
+
+            <footer class="text-white text-center py-3">
+                <p class="m-0">&copy; 2025 MinoLab - Todos os direitos reservados</p>
+            </footer>
+</body>
+
+</html>
